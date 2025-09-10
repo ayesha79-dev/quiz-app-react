@@ -1,0 +1,33 @@
+/* 
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'poppins';
+ background: -webkit-linear-gradient(to right, #cbad6d, #d53369);  
+background: linear-gradient(to right, #cbad6d, #d53369); 
+} */
+
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #a978dd 0%, #2575fc 100%);
+            padding: 20px;
+        }
+
